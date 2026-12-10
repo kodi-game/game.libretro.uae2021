@@ -1,1 +1,1 @@
-uae2021 https://github.com/libretro/libretro-uae/archive/5dbac2bf90b2dddf9d3f8d5b2ccad0651f798c1d.tar.gz
+uae2021 https://github.com/libretro/libretro-uae/archive/80a612b323d55d68fac818a5e147606585ea942a.tar.gz
